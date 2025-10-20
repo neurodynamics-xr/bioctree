@@ -59,7 +59,6 @@ exportLineWaveVideo(X, x, t, 'demo_rect_wiggles.mp4', 24, 'Save',0, ...
     'NumLines',size(X,1),'TraceLineWidth',0.5, ...
     'TraceColor',[0.1 0.1 0.1], 'WiggleScale', 1.5);
 
-%% 
 
 %% 0) You already built Y, x, ty
 % Y: [Nx x T] = crossfaded line-time array
